@@ -141,5 +141,44 @@ export const MASTER_SITES: SiteEntry[] = [
     liveUrl: process.env.NEXT_PUBLIC_URL_ALBA || 'https://alba-brunch.vercel.app',
     localUrl: 'http://localhost:3010',
     repoFolder: 'alba-brunch'
+  },
+  {
+    id: 'kobe-steakhouse',
+    name: 'KOBE // 192',
+    category: 'Hospitality',
+    tagline: 'Dry-Aged Steakhouse & Bourbon Lounge',
+    description:
+      '45-day dry-aged prime cuts, raw bar, Butcher’s Table cut & butter customizer & booth booking.',
+    image: '/assets/interior.jpg',
+    palette: ['#100F0E', '#C69C53', '#6E1F24'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_KOBE || 'https://kobe-steakhouse.vercel.app',
+    localUrl: 'http://localhost:3011',
+    repoFolder: 'kobe-steakhouse'
+  },
+  {
+    id: 'verde-taqueria',
+    name: 'VERDE // CANTINA',
+    category: 'Hospitality',
+    tagline: 'Oaxacan Masa & Mezcaleria',
+    description:
+      'Heirloom blue corn tacos, aguachile, 3-taco flight builder & mezcaleria table reservations.',
+    image: '/assets/bakery.jpg',
+    palette: ['#1E4D45', '#E08A1E', '#F7F3EA'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_VERDE || 'https://verde-taqueria.vercel.app',
+    localUrl: 'http://localhost:3012',
+    repoFolder: 'verde-taqueria'
+  },
+  {
+    id: 'saffron-atelier',
+    name: 'Saffron Atelier',
+    category: 'Hospitality',
+    tagline: 'Contemporary Indian Spice Kitchen & Chai Salon',
+    description:
+      'Charcoal tandoor plates, 24h black dal, Tasting Thali studio & Assam masala chai salon.',
+    image: '/assets/craft.jpg',
+    palette: ['#351A28', '#D18B28', '#FAF5EB'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_SAFFRON || 'https://saffron-atelier.vercel.app',
+    localUrl: 'http://localhost:3013',
+    repoFolder: 'saffron-atelier'
   }
 ];

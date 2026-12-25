@@ -13,3 +13,6 @@ A collection of production-ready Next.js App Router websites. To deploy any proj
 | `trattoria-faro` | **Trattoria Faro** — Coastal Italian Wood-Fired Pizza & Pasta |
 | `nori-izakaya` | **NORI // IZAKAYA** — Tokyo Ramen, Yakitori & Highball Bar |
 | `alba-brunch` | **Alba Brunch Club** — Mediterranean All-Day Brunch & Juice Bar |
+| `kobe-steakhouse` | **KOBE // 192** — Dry-Aged Steakhouse & Bourbon Lounge |
+| `verde-taqueria` | **VERDE // CANTINA** — Oaxacan Masa & Mezcaleria |
+| `saffron-atelier` | **Saffron Atelier** — Contemporary Indian Spice Kitchen & Chai Salon |
