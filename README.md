@@ -10,3 +10,6 @@ A collection of production-ready Next.js App Router websites. To deploy any proj
 | `atelier-vesper` | **Atelier Vesper** — Fine Dining Bistro & Natural Wine Bar |
 | `maison-levain` | **Maison Levain** — Artisanal Patisserie & Custom Cake Studio |
 | `aura-botanicals` | **Aura Botanicals** — Skincare & Fragrance Apothecary |
+| `trattoria-faro` | **Trattoria Faro** — Coastal Italian Wood-Fired Pizza & Pasta |
+| `nori-izakaya` | **NORI // IZAKAYA** — Tokyo Ramen, Yakitori & Highball Bar |
+| `alba-brunch` | **Alba Brunch Club** — Mediterranean All-Day Brunch & Juice Bar |

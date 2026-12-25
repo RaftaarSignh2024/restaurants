@@ -102,5 +102,44 @@ export const MASTER_SITES: SiteEntry[] = [
     liveUrl: process.env.NEXT_PUBLIC_URL_FORGE || 'https://forge-gym.vercel.app',
     localUrl: 'http://localhost:3007',
     repoFolder: 'forge-gym'
+  },
+  {
+    id: 'trattoria-faro',
+    name: 'Trattoria Faro',
+    category: 'Hospitality',
+    tagline: 'Coastal Italian Wood-Fired Pizza & Pasta',
+    description:
+      '48h sourdough Neapolitan pizza studio, seasonal pasta menu, order bag & table reservation modal.',
+    image: '/assets/bakery.jpg',
+    palette: ['#B6462B', '#4F6238', '#F8F3EA'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_FARO || 'https://trattoria-faro.vercel.app',
+    localUrl: 'http://localhost:3008',
+    repoFolder: 'trattoria-faro'
+  },
+  {
+    id: 'nori-izakaya',
+    name: 'NORI // IZAKAYA',
+    category: 'Hospitality',
+    tagline: 'Tokyo Ramen, Yakitori & Highball Bar',
+    description:
+      '18h broth & noodle Ramen Lab customizer, binchotan skewers, highballs & counter booking.',
+    image: '/assets/craft.jpg',
+    palette: ['#141312', '#E5A93C', '#F5F0E6'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_NORI || 'https://nori-izakaya.vercel.app',
+    localUrl: 'http://localhost:3009',
+    repoFolder: 'nori-izakaya'
+  },
+  {
+    id: 'alba-brunch',
+    name: 'Alba Brunch Club',
+    category: 'Hospitality',
+    tagline: 'Mediterranean All-Day Brunch & Juice Bar',
+    description:
+      'Shakshuka, whipped feta tartines, cold-pressed botanicals & courtyard patio reservations.',
+    image: '/assets/hero.jpg',
+    palette: ['#2B5B75', '#D48C3B', '#FAF6EE'],
+    liveUrl: process.env.NEXT_PUBLIC_URL_ALBA || 'https://alba-brunch.vercel.app',
+    localUrl: 'http://localhost:3010',
+    repoFolder: 'alba-brunch'
   }
 ];
